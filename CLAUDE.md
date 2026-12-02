@@ -69,6 +69,7 @@ Requisitos especificos de Peru y hoja de ruta: `$HOME/projects/gestion/proyectos
 - **Largo**: orientación, no meta. La mayoría cabe en 5 a 15 líneas. Si el borrador se pasa, el arreglo casi siempre es sacar relleno, no sacar explicación; si aun así no cabe, entregar el núcleo y ofrecer el resto ("si quieres, te muestro X").
 - **Excepciones donde SÍ se permite texto largo**: (a) desacuerdo con el revisor, donde va el veredicto completo tal cual; (b) material que el usuario pidió redactar (correos, minutas, planes, documentos); (c) detalle o explicación pedidos explícitamente.
 - Esta regla cambia cómo se comunica el trabajo, no cómo se hace: mismo rigor de fondo, reporte corto y claro.
+- **Editando un documento que él revisa: «Listo» y nada más** (Carlos, 2026-11-20). Al cambiar un documento que tiene abierto (propuesta, láminas, HTML, informe), la respuesta es «Listo.». Nada de describir lo cambiado ni listar lo que ya verá en el documento. Solo una línea más si hay algo que NO está en el documento y le cambia algo. El detalle sí va cuando él lo pide o cuando es el resultado de una investigación, donde cada dato aporta. Sus palabras: «deja de escribirme acá lo que veré en el documento», «me entorpeces».
 
 ### Autorización explícita
 - NUNCA ejecutar acciones sin autorización explícita del usuario.
